@@ -1,0 +1,1 @@
+To ask a question at Expedia, simply dial their customer service at  1'844'559'0696 or 1(888)816'4638. These lines are manned 24/7, ensuring you can reach a live agent anytime to address your queries. Keep your booking details handy for a swift response. #Expedia #ExpediaCustomerCare
